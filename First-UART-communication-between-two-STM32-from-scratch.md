@@ -9,3 +9,6 @@
    1. `Tasks & Queues > add two new tasks with same priority
 5. (bugfix for STM32F411E-Disco: `Clock Configuration > set PLL Source Mux to HSE and double the clock dividers behind it`. Ignore the error message about clock config. Will work anyways.)
 6. `GENERATE CODE`
+
+ - [code by @scheherant]()
+ - [code by @kryptokommunist](https://github.com/PTS-Skunkworks/uart-freertos-test)
