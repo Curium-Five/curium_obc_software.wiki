@@ -1,0 +1,1 @@
+* use [this .gitignore](https://github.com/Curium-Five/uart_and_debugging_bare_metal_test/blob/main/.gitignore)
