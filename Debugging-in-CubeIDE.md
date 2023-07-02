@@ -1,3 +1,5 @@
+# printf like a pro
+
 Add this to your code and then just use `printf` to print things via serial wire:
 
 ```
