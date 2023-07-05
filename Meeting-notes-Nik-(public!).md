@@ -3,7 +3,7 @@
 * use miniterm/minicom to connect to the microcontrollers
     * use printk instead of printf
 * have a coding standard see upsat/qubik standard
-* using assetion helps, on mcu you don't have stack
+* using assertion helps (upsat used C_ASSERT), on mcu you don't have stack
 * critical variables stored multiple times
 * increasing FreeRTOS stack size if weird things happen
 * if you don't store huge amount of data, do not use SD card. Use permanent memory chip instead.
