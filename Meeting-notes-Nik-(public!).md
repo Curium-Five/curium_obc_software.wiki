@@ -10,6 +10,26 @@
 * ensure all optimization options in the compilers are turned off. So debugging works.
 * priority on getting a development/debbuging setup working
 
+### Chat-GPT summary:
+
+* Discussed the nature of embedded systems including their simplicity and challenges, particularly in debugging and the change in mindset needed for programming them.
+* Talked about the need to understand timing constraints and hardware constraints in embedded systems.
+* Discussed the communication protocol used in SATNOX and the need to understand when a packet starts and stops.
+* Discussed ECSS protocol and its composition including the type, sequence, ID and data field header.
+* Discussed the need for coding standards in embedded systems for easier development and debugging.
+* Discussed the role and importance of assertions, watchdog, heartbeat and multivariables in ensuring system reliability and fault tolerance.
+* Discussed the need for understanding real-time constraints in embedded projects.
+* Discussed the use of FreeRTOS in the project and the importance of understanding task priorities.
+* Discussed problems with using SD cards in embedded systems and the potential for using other types of memory.
+
+#### Next Steps:
+
+* Review the meeting content to understand the technicalities of embedded systems, communication protocols, and FreeRTOS.
+* Familiarize with the coding standards for easier development and debugging.
+* Understand the real-time constraints of your specific project.
+* Look for alternatives for SD cards for memory storage to avoid potential problems.
+* Further discussions on debugging techniques, understanding ECSS protocol and more information on FreeRTOS.
+
 
 ## 05.07
 
