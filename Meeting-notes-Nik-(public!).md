@@ -1,3 +1,16 @@
+## next meeting
+
+**Questions**
+* How does the upsat UART work? No interrupt callback?
+* How does the upsat HLDLC work? Seems to just drop packets that have errors? No rejection response?
+
+
+## 05.07
+
+* Simulate ground station with python etc to send ecss bitstream
+* Hldlc: Check for each character. Start flag character and end flag.  Character.
+* Software injection tool. JTAG: you can read write in all parts of ram. Use it to introduce bitflips in random parts ram.
+
 ## 30.06
 * Use a debugger to understand system
 * use miniterm/minicom to connect to the microcontrollers
@@ -29,10 +42,3 @@
 * Understand the real-time constraints of your specific project.
 * Look for alternatives for SD cards for memory storage to avoid potential problems.
 * Further discussions on debugging techniques, understanding ECSS protocol and more information on FreeRTOS.
-
-
-## 05.07
-
-* Simulate ground station with python etc to send ecss bitstream
-* Hldlc: Check for each character. Start flag character and end flag.  Character.
-* Software injection tool. JTAG: you can read write in all parts of ram. Use it to introduce bitflips in random parts ram.
