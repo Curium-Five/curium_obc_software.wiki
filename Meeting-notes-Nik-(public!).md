@@ -12,8 +12,14 @@
 - Nik edited the interrupt functions because the HAL library was not working:
     - https://github.com/nchronas/ecss_services/blob/rtos_switch_task_notify_fix/platform/obc/hal/stm32/uart_hal.c
     - https://github.com/nchronas/upsat-obc-software/blob/master/cubeMX/obc/Src/stm32f4xx_it.c
+    - just use `HAL_UART_Receive_IT(&huart1, data->uart_buf, 1)` for characterwise processing and mirror logic from above
 - For Python script: Connect Rx to Tx on USB dongle to test functionality independent of STM32
 - Writing software: Reduce complexity. Do one thing at a time. Write and test Python script as one thing. Then you don't have to worry if it's Python script or the STM32 code.
+
+#### Next Steps:
+
+* write HLDLC receive and send functions in Python script and test that
+* write HLDLC receive and send functions in STM32 code and test that
 
 ## 05.07
 
