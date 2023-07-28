@@ -1,9 +1,19 @@
 ## next meeting
 
+## 28.07
+
 **Questions**
 * How does the upsat UART work? No interrupt callback?
 * How does the upsat HLDLC work? Seems to just drop packets that have errors? No rejection response?
 
+- Memory-Chip instead of SD card
+    - -> Check what other people have used for cubesats and use that. SD card had often resulted in problems over his professional career.
+- I2C on Arnes PCB design -> had problems. Make sure to test that thoroughly. Everything working properly and suddenly a sensor locks up and you can not use the bus at all has happened before. Make sure to do a lot of testing.
+- Nik edited the interrupt functions because the HAL library was not working:
+    - https://github.com/nchronas/ecss_services/blob/rtos_switch_task_notify_fix/platform/obc/hal/stm32/uart_hal.c
+    - https://github.com/nchronas/upsat-obc-software/blob/master/cubeMX/obc/Src/stm32f4xx_it.c
+- For Python script: Connect Rx to Tx on USB dongle to test functionality independent of STM32
+- Writing software: Reduce complexity. Do one thing at a time. Write and test Python script as one thing. Then you don't have to worry if it's Python script or the STM32 code.
 
 ## 05.07
 
