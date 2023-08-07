@@ -1,4 +1,4 @@
-# HLDLC
+# HDLC
 
 The [High-Level Data Link Control](https://de.wikipedia.org/wiki/High-Level_Data_Link_Control) is used to be able to transmit frames over the serial UART interface. Essentially it consists of a flag delimiting the frames and an encoding/decoding scheme for the case that the flag or the escape character is part of the frame data.
 
