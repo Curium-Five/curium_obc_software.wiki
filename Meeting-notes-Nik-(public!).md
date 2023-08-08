@@ -1,6 +1,30 @@
 ## next meeting
 
-ceedling unity
+## 08.08
+
+### suggestions
+
+### suggestions by Nik
+
+- Keep the code adaptable and modular. If extra components like checksums, length, addressing are added, they should be easy to comment out or remove if needed.
+- To avoid magic numbers, use `define` to create meaningful names that make the code more readable.
+- The lower layer should be agnostic of what's happening, focusing on sending and receiving bytes, decoding, and checking for errors.
+- Implement a lot of different test sentences to check all the different edge cases.
+- Move the HDLC implementation into its own C file as a module, separating it from the main file.
+- Avoid using queues for inter-thread communication from the interrupt to the thread, just hard-code the buffer.
+- Consider using Unity or Ceedling for unit testing instead of CMocka.
+- Avoid using DMA for receiving data, just use interrupt.
+- Create the module for the next time a library essential for HDLC that doesn't have any hardware-specific stuff, then create some test cases to ensure everything works.
+- Start implementing ECSS services with the Test Service, then the Function Management Service, and finally create the Housekeeping Service with some dummy payloads.
+
+### next steps
+
+- Implement the suggestions given by Nik in the current code.
+- Create test cases in Python to check the implementation.
+- Move the HDLC implementation into its own C file as a module.
+- Implement unit testing using Unity or Ceedling for the STM32 code
+- Start implementing basic ECSS services (Test Service, Function Management Service, Housekeeping Service with some dummy payloads).
+- Have a follow-up meeting to discuss progress and further steps.
 
 ## 28.07
 
