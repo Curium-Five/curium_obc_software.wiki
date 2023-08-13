@@ -1,5 +1,7 @@
 ## next meeting
 
+- How do I measure CPU cycles? How do I optimize?
+
 ## 08.08
 
 ### suggestions
