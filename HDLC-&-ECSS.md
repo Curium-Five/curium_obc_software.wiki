@@ -27,3 +27,23 @@ PUS standardized service types considered suitable for use by that mission, each
 ### mission-specific additional service types
 
 All mission-specific additional service types:
+
+### examination of the STM32 repo 
+
+For the existing C++ library there exists a repo where the ECSS library is integrated into an STM32 [project](https://gitlab.com/acubesat/obc/mockup-4):
+
+* The main.c runs the `main_cpp()` inside a forever loop. That function is defined in the [mockup.cpp](https://gitlab.com/acubesat/obc/mockup-4/-/blob/master/Src/mockup.cpp).
+ * the function then spins up multiple tasks
+  * then it also includes the files: [`#include <ECSSObjects.h>`](https://gitlab.com/acubesat/obc/mockup-4/-/blob/master/Inc/ECSSObjects.h) which does point to [`ECSSObjects.cpp`](https://gitlab.com/acubesat/obc/mockup-4/-/blob/master/Src/Platform/ECSSObjects.cpp) [`#include <ECSSPeriodicTask.h>`](link missing)
+ * I converted the [C project](https://github.com/Curium-Five/uart-freertos-test) to C++. The ECSS library is included using git submodule add. Then I get
+
+```
+make -j7 all 
+arm-none-eabi-gcc -o "mockup-4.elf" @"objects.list"   -mcpu=cortex-m4 -T"../" --specs=nosys.specs -Wl,-Map="mockup-4.map" -Wl,--gc-sections -static --specs=nano.specs -mfloat-abi=soft -mthumb -Wl,--start-group -lc -lm -Wl,--end-group
+/Applications/STM32CubeIDE.app/Contents/Eclipse/plugins/com.st.stm32cube.ide.mcu.externaltools.gnu-tools-for-stm32.10.3-2021.10.macos64_1.0.200.202301161003/tools/bin/../lib/gcc/arm-none-eabi/10.3.1/../../../../arm-none-eabi/bin/ld: read in flex scanner failed
+collect2: error: ld returned 1 exit status
+make: *** [makefile:67: mockup-4.elf] Error 1
+"make -j7 all" terminated with exit code 2. Build might be incomplete.
+```
+ 
+
