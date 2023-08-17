@@ -1,1 +1,3 @@
-There is a doctoral thesis that contains a good overview in chapter 3: [link](https://elib.uni-stuttgart.de/handle/11682/11222). The code is published [here](https://egit.irs.uni-stuttgart.de/fsfw/fsfw) and might be suitable for usage by us. It was used in at least three very well developed satellite projects: Flying Laptop, [SOURCE](https://git.ksat-stuttgart.de/source), [EIVE](https://egit.irs.uni-stuttgart.de/eive).
+There is a doctoral thesis that contains a good overview in chapter 3: [link](https://elib.uni-stuttgart.de/handle/11682/11222). The code is published [here](https://egit.irs.uni-stuttgart.de/fsfw/fsfw) and might be suitable for usage by us. It was used in at least three very well developed satellite projects. Links to code repos: Flying Laptop, [SOURCE](https://git.ksat-stuttgart.de/source), [EIVE](https://egit.irs.uni-stuttgart.de/eive).
+
+Also there is a nice blogpost giving an overview [here](https://robamu.github.io/post/gsoc-post/).
