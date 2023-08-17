@@ -6,3 +6,5 @@ This gives a good overview how it makes software development easier by providing
 
 
 ![](https://robamu.github.io/img/gsoc-post/software_schematic.png)
+
+A beautiful example of implementation in [SOURCE](https://git.ksat-stuttgart.de/source/sourceobsw/-/tree/main/mission). E.g. check out the device handler classes for the hardware components [here](https://git.ksat-stuttgart.de/source/sourceobsw/-/tree/main/mission/devices).
