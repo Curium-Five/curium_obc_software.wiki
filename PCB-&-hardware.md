@@ -4,57 +4,27 @@
 
 The total number of devices is 45:
 
-1. **stm32f405**: 1 device
-   - Main microcontroller chip for real-time applications.
+Sure, here is the list of devices along with the count and their functionality:
 
-2. **stm32mp13-i2c**: 1 device
-   - Communication interface for low-speed peripherals.
+1. Main microcontroller chip for real-time applications: 1
+2. Communication interface for low-speed peripherals: 1
+3. Device that multiplexes 8 I2C buses for connecting any master IC to I2C slaves: 2
+4. Imaging devices that could represent cameras or image sensors: 4
+5. Infrared thermal sensors for non-contact temperature measurements: 6
+6. Device that controls LEDs or servo motors: 1
+7. Device that tracks rotation or twist with a 3-axis digital gyroscope: 1
+8. Integrated battery monitor and protector for single-cell Li-Ion batteries: 1
+9. 16-bit I/O expanders for the I2C bus: 2
+10. Quad channel, I2C, nonvolatile memory, digital potentiometers: 4
+11. Octal I2C voltage, current, and temperature monitors: 2
+12. 9-axis MotionTracking device that combines gyroscope, accelerometer, compass, and a DMP: 1
+13. High performance 3-axis gyroscope: 1
+14. Maximum Power Point Trackers for solar charging optimization: 4
+15. Single channel current-limited load switches: 8
+16. Zero-drift, current-sensing amplifiers with integrated comparators: 4
+17. Payload devices connected to the system, including UART, I2C, and power control capabilities: 4
 
-3. **nxp,pca9547**: 2 devices
-   - Multiplexes 8 I2C buses for connecting any master IC to I2C slaves.
-
-4. **ti,mcf8315a**: 4 devices
-   - Imaging devices that could represent cameras or image sensors.
-
-5. **melexis,mlx90640**: 6 devices
-   - Infrared thermal sensors for non-contact temperature measurements.
-
-6. **st,pca9685**: 1 device
-   - Controls LEDs or servo motors.
-
-7. **st,a3g4250d**: 1 device
-   - Tracks rotation or twist with a 3-axis digital gyroscope.
-
-8. **ti,bq76920**: 1 device
-   - Integrated battery monitor and protector for single-cell Li-Ion batteries.
-
-9. **microchip,mcp23017**: 2 devices
-   - 16-bit I/O expanders for the I2C bus.
-
-10. **adi,ad5254**: 4 devices
-    - Quad channel, I2C, nonvolatile memory, digital potentiometers.
-
-11. **ltc,ltc2991**: 2 devices
-    - Octal I2C voltage, current, and temperature monitors.
-
-12. **invensense,icm20948**: 1 device
-    - 9-axis MotionTracking device that combines gyroscope, accelerometer, compass, and a DMP.
-
-13. **invensense,iam20380**: 1 device
-    - High performance 3-axis gyroscope.
-
-14. **pts,mppt**: 4 devices
-    - Maximum Power Point Trackers for solar charging optimization.
-
-15. **diodes,AP22653Q**: 8 devices
-    - Single channel current-limited load switches.
-
-16. **ti,ina202**: 4 devices
-    - Zero-drift, current-sensing amplifiers with integrated comparators.
-
-17. **pts,payload**: 4 devices
-    - Payload devices connected to the system, including UART, I2C, and power control capabilities.
-
+So, the total number of individual devices is 45.
 # hardware setup and tips
 
 ## connecting the UPSAT OBC PCB via SWD for flashing
