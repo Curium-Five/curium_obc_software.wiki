@@ -24,7 +24,6 @@ Sure, here is the list of devices along with the count and their functionality:
 16. Zero-drift, current-sensing amplifiers with integrated comparators: 4
 17. Payload devices connected to the system, including UART, I2C, and power control capabilities: 4
 
-So, the total number of individual devices is 45.
 # hardware setup and tips
 
 ## connecting the UPSAT OBC PCB via SWD for flashing
