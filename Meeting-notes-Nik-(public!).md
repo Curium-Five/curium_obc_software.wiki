@@ -1,5 +1,6 @@
 ## next meeting
 
+- when creating a new cmake project: static library vs executable?
 - How do I measure CPU cycles? How do I optimize?
 
 ## 08.08
