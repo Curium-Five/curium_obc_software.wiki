@@ -8,3 +8,10 @@ This gives a good overview how it makes software development easier by providing
 ![](https://robamu.github.io/img/gsoc-post/software_schematic.png)
 
 A beautiful example of implementation in [SOURCE](https://git.ksat-stuttgart.de/source/sourceobsw/-/tree/main/mission). E.g. check out the device handler classes for the hardware components [here](https://git.ksat-stuttgart.de/source/sourceobsw/-/tree/main/mission/devices).
+
+## using it on MacOS
+
+configure cubestm project with makefile. This is a new feature, you need the [latest CubeIDE (13.1)](https://www.st.com/en/development-tools/stm32cubeide.html#get-software)
+```
+brew install armmbed/formulae/arm-none-eabi-gcc
+```
