@@ -1,0 +1,1 @@
+We could base it on [this project](https://github.com/robamu-org/tmtccmd). Which is also tied to the university of Stuttgarts missions. Used in two satellite missions.
