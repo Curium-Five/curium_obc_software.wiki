@@ -6,7 +6,7 @@ The total number of devices is 45:
 
 Sure, here is the list of devices along with the count and their functionality:
 
-1. Main microcontroller chip for real-time applications: 1
+1. Main microcontroller chip for real-time applications: 1 (stm32f405)
 2. Communication interface for low-speed peripherals: 1
 3. Device that multiplexes 8 I2C buses for connecting any master IC to I2C slaves: 2
 4. Imaging devices that could represent cameras or image sensors: 4
