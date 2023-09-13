@@ -11,7 +11,29 @@ A beautiful example of implementation in [SOURCE](https://git.ksat-stuttgart.de/
 
 ## using it on MacOS
 
-configure cubestm project with makefile. This is a new feature, you need the [latest CubeIDE (13.1)](https://www.st.com/en/development-tools/stm32cubeide.html#get-software)
+* get [CLion](https://www.jetbrains.com/help/clion/embedded-development.html)
+* use CubeMX and generate a project file with target STM32CubeIDE
+* open in STM32CubeIDE and `rightclick project > Convert to C++`
+* open the .ioc file in CLion: `File > open`
+  * Clion will automatically generate an Cmake file
+* add `fsfw` repo, the fsfw config file to the project folder
+* modify Cmake file to include those and add FreeRTOS as additional library ([see](https://github.com/Curium-Five/fsfw-test/blob/main/CMakeLists.txt)):
 ```
-brew install armmbed/formulae/arm-none-eabi-gcc
+file(GLOB_RECURSE FreeRTOS_SOURCES "Middlewares/Third_Party/FreeRTOS/Source/*.*")
+add_library(FreeRTOS ${FreeRTOS_SOURCES})
+
+set(LIB_FSFW_NAME fsfw)
+set(LIB_OS_NAME FreeRTOS)
+set(FSFW_OSAL
+        freertos
+        CACHE STRING "OS for the FSFW")
+set(FSFW_CONFIG_PATH "config_default")
+add_subdirectory(fsfw)
+
+# this comes after add_executable
+
+target_link_libraries(${PROJECT_NAME}.elf PRIVATE fsfw FreeRTOS)
 ```
+
+
+[Example repo](https://github.com/Curium-Five/fsfw-test)
