@@ -16,7 +16,7 @@ A beautiful example of implementation in [SOURCE](https://git.ksat-stuttgart.de/
 * open in STM32CubeIDE and `rightclick project > Convert to C++`
 * open the .ioc file in CLion: `File > open`
   * Clion will automatically generate an Cmake file
-* add `fsfw` repo, the fsfw config file to the project folder
+* add `fsfw` [repo](https://github.com/Curium-Five/fsfw-test/tree/main/fsfw), the [fsfw config file](https://github.com/Curium-Five/fsfw-test/blob/main/config_default/FSFWConfig.h) to the project folder
 * modify Cmake file to include those and add FreeRTOS as additional library ([see](https://github.com/Curium-Five/fsfw-test/blob/main/CMakeLists.txt)):
 ```
 file(GLOB_RECURSE FreeRTOS_SOURCES "Middlewares/Third_Party/FreeRTOS/Source/*.*")
