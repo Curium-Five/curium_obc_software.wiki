@@ -15,7 +15,8 @@ A beautiful example of implementation in [SOURCE](https://git.ksat-stuttgart.de/
 * use CubeMX and generate a project file with target STM32CubeIDE
 * open in STM32CubeIDE and `rightclick project > Convert to C++`
 * open the .ioc file in CLion: `File > open`
-  * Clion will automatically generate an Cmake file
+  * CLion will automatically generate an Cmake file
+  * CLion should open up a board configurator automatically and let you choose the right board
 * add `fsfw` [repo](https://github.com/Curium-Five/fsfw-test/tree/main/fsfw), the [fsfw config file](https://github.com/Curium-Five/fsfw-test/blob/main/config_default/FSFWConfig.h) to the project folder
 * modify Cmake file to include those and add FreeRTOS as additional library ([see](https://github.com/Curium-Five/fsfw-test/blob/main/CMakeLists.txt)):
 ```
@@ -49,4 +50,9 @@ make
 sudo make install
 ```
 
-Now the binary is at `/usr/local/bin/openocd`. 
+Now the binary is at `/usr/local/bin/openocd`. Then edit CLion to point to the OpenOCD binary:
+
+
+![](https://i.stack.imgur.com/iHdjD.png)
+
+Now it should work.
