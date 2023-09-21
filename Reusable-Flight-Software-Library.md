@@ -37,3 +37,16 @@ target_link_libraries(${PROJECT_NAME}.elf PRIVATE fsfw FreeRTOS)
 
 
 [Example repo](https://github.com/Curium-Five/fsfw-test)
+
+Then install the OpenOCD from STM for debugging (ST-Link not supported otherwise, tested on Mac OS). You need homebrew:
+
+```
+git clone https://github.com/STMicroelectronics/OpenOCD
+cd OpenOCD
+./bootstrap
+./configure --enable-stlink --disable-werror
+make
+sudo make install
+```
+
+Now the binary is at `/usr/local/bin/openocd`. 
