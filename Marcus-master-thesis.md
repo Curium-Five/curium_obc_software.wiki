@@ -7,3 +7,4 @@ Marcus wants to write a master thesis @ [HPI OSM faculty](https://osm.hpi.de) ab
   * Simulate single event upsets in the binary code by manipulating that and then testing it: https://gitlab.com/acubesat/obc/seu-tester
   * [paper on EMPs that triggers SEUs using EMP](https://inria.hal.science/hal-01961008/document)
   * [thesis on designing a cubesat software + radiation hardening](https://www.diva-portal.org/smash/get/diva2:1499093/FULLTEXT01.pdf)
+  * [paper describing development of a software simulating SEUs for cubesats](https://drive.google.com/file/d/1pcHS21sdS9qOGtFpiv2cRjHNNf6MDFiD/view) 🫶🏻
