@@ -1,6 +1,8 @@
 Check out these [tutorials](* check out this training https://gitlab.com/acubesat/software-management/-/wikis/New-OBSW-Members-Training
 )
 
+Also this [official handbook](https://www.freertos.org/fr-content-src/uploads/2018/07/161204_Mastering_the_FreeRTOS_Real_Time_Kernel-A_Hands-On_Tutorial_Guide.pdf) for FreeRTOS is amazing.
+
 Real-time systems have soft and hard deadline requirements, such as e.g. needing to respond to keyboard strokes in time. But then there are also hard requirements such as responding to an airbag sensor too slowly.
 
 Freertos is a real-time kernel or real-time scheduler. It allow application to be organized into a set of independent threads of execution. The kernel will decide which thead is ececuted based on the priority given by the designer.
